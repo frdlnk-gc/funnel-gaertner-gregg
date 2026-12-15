@@ -1,0 +1,138 @@
+{
+ "firma": "Gärtner Gregg",
+ "firma_genitiv": "von Gärtner Gregg",
+ "stelle": "Raumbegrüner (m/w/d)",
+ "ort": "Nordkirchen",
+ "plz": "59394",
+ "branche": "galabau",
+ "stelle_id": 1563,
+ "farbe_primary": "#4C7A12",
+ "farbe_secondary": "#80C41C",
+ "region_badge": "Nordkirchen & Umgebung",
+ "benefit_top": "Überwiegend im Warmen arbeiten",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Überwiegend im Warmen: deine Pflegetouren führen dich in Büros, Hotels, Kliniken und öffentliche Gebäude",
+  "Urlaubsgeld & Urlaubsanspruch, der mit der Länge des Anstellungsverhältnisses wächst",
+  "Keine Montageeinsätze mit Übernachtung",
+  "Überstunden auch mal als freien Tag nehmen, wenn die Tourenplanung es zulässt",
+  "Firmenhandy & Jobrad-Leasing",
+  "Ermäßigte Preise für Pflanzen und Gartenprodukte & Rabatte bei Partnerunternehmen",
+  "Interne Karrierechancen, flache Hierarchien & strukturierte Abläufe",
+  "Freundliches Arbeitsklima, Betriebsausflüge & Mitarbeiter-Events"
+ ],
+ "aufgaben": [
+  "Du pflegst regelmäßig Pflanzen in Büros, Hotels, Kliniken und öffentlichen Gebäuden, überwiegend in Hydrokultur",
+  "Du wässerst, düngst und schneidest Pflanzen bedarfsgerecht zurück und hältst Pflanzen und Gefäße sauber",
+  "Du kontrollierst den Pflanzenzustand, erkennst Schädlinge und Pflegebedarf und führst geeignete Maßnahmen durch",
+  "Du dokumentierst Pflegearbeiten und Besonderheiten mit unserer selbst entwickelten App",
+  "Du bist freundlicher und zuverlässiger Ansprechpartner für unsere Kunden vor Ort und planst nach der Einarbeitung eigenständig",
+  "Ergänzend unterstützt du unser Team bei Begrünungsprojekten"
+ ],
+ "anforderung": "Du hast Freude an Pflanzen und Interesse an ihrer langfristigen Pflege. Eine gärtnerische Ausbildung oder praktische Pflanzenerfahrung ist willkommen, ein Quereinstieg mit Lernbereitschaft ist ebenfalls möglich. Du hast handwerkliches Geschick, packst bei Begrünungsprojekten mit an und bist körperlich belastbar für gelegentlich schwerere Arbeiten. Du arbeitest sorgfältig, zuverlässig und selbstständig, trittst freundlich auf und hast den Führerschein Klasse B für Pflegetouren im Münsterland und Ruhrgebiet. In die Hydrokultur und unsere Pflege-App arbeiten wir dich ein.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Gärtnerische Ausbildung",
+   "icon": "🌱",
+   "qualifikationen": [
+    {
+     "label": "Mehr als 5 Jahre Erfahrung",
+     "icon": "💪"
+    },
+    {
+     "label": "2–5 Jahre Erfahrung",
+     "icon": "📈"
+    },
+    {
+     "label": "Gerade ausgelernt",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Praktische Pflanzenerfahrung",
+   "icon": "🪴",
+   "qualifikationen": [
+    {
+     "label": "Mehr als 5 Jahre Praxis",
+     "icon": "💪"
+    },
+    {
+     "label": "2–5 Jahre Praxis",
+     "icon": "📈"
+    },
+    {
+     "label": "Unter 2 Jahre Praxis",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Quereinstieg / anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1999",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "18",
+    "label": "Mitarbeitende"
+   }
+  ],
+  "text": "Gärtner Gregg aus Nordkirchen begrünt Büros, Hotels, Kliniken und öffentliche Gebäude und pflegt die Pflanzen regelmäßig bei den Kunden vor Ort, überwiegend in Hydrokultur. Dich erwartet ein Team, das sich gegenseitig unterstützt."
+ },
+ "kunde_tab": "144 Gärtner Gregg",
+ "quelle": "https://gaertner-gregg.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/f01-mitarbeiterin-pflanzenpflege.jpg",
+ "bilder": [
+  "img/f11-pflanzenwand-treppe.jpg",
+  "img/f15-buero-pflanzen.jpg",
+  "img/f08-buero-dracaena.jpg",
+  "img/f03-gewaechshaus-dracaena.jpg",
+  "img/f06-lieferung-objekt.jpg",
+  "img/f17-wartebereich.jpg",
+  "img/f04-gewaechshaus-ficus.jpg",
+  "img/f07-oliven-pflanzkuebel.jpg"
+ ],
+ "video": {
+  "src": "img/video.mp4",
+  "poster": "img/video-poster.jpg"
+ },
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Nordkirchen (59394)"
+ },
+ "meta_geo": [
+  "Berger 7, 59394 Nordkirchen"
+ ]
+}
